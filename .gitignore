@@ -1,7 +1,14 @@
-# Temporary exe copy (uploaded as release asset, not tracked in repo)
+# Temporary exe copies (uploaded as release assets, not tracked in repo)
 WhatsAppViewerAI.exe
 *.exe
+
+# WPF version exe (uploaded as release asset)
+wpf/WhatsAppViewerAI.exe
 
 # Runtime files (not part of release)
 crash_log.txt
 WhatsAppViewerAI.json
+wpf/crash_log.txt
+wpf/WhatsAppViewerAI.json
+# Third-party libraries: built with a local path inside, shipped in the release asset
+wpf/*.dll
